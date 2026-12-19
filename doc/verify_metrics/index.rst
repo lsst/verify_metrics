@@ -25,7 +25,7 @@ Basics
 ------
 
 - This repository should only contain metric and specification YAML files.
-  Don't add Python code; instead consider extending the `lsst.verify` API in the :ref:`verify <verify-package>` package.
+  Don't add Python code; instead consider extending the `lsst.verify` API in the :ref:`verify <lsst.verify>` package.
 
 - Follow `LSST Data Management's workflow <https://developer.lsst.io/processes/workflow.html>`_ for contributions.
 
